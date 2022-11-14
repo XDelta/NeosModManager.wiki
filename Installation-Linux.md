@@ -71,3 +71,5 @@ ln -s ~/.local/share/bottles/bottles ~/bottles
 - Click on Programs in the sidebar.
 - Click the plus to manually add NeosModManager
 - Click the refresh arrow to search for installed programs
+
+**Check out [Usage](../Usage) Next**
