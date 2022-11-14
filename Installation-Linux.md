@@ -72,4 +72,4 @@ ln -s ~/.local/share/bottles/bottles ~/bottles
 - Click the plus to manually add NeosModManager
 - Click the refresh arrow to search for installed programs
 
-**Check out [Usage](../wiki/Usage) Next**
+**Check out [[Usage|Usage]] Next**

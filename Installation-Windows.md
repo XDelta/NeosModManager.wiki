@@ -8,4 +8,4 @@
 1. Run `NeosModManager.exe`
 1. Open the Settings page and set the Neos path to where you have your `Neos.exe` using the path picker
 
-**Check out [Usage](../wiki/Usage) Next**
+**Check out [[Usage|Usage]] Next**
