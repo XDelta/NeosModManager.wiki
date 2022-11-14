@@ -22,13 +22,12 @@ These folder include:
 
 ## Configuration
 
-### config.json
-
+### Config File
 NMM stores its settings in `config.json` in the same directory as the application, here is an example config.
 
 ```json
 {
-  "NeosInstallDirectory": "R:\\SteamLibrary\\steamapps\\common\\NeosVRBetaBuilds\\NeosStandalone\\app",
+  "NeosInstallDirectory": "R:\\SteamLibrary\\steamapps\\common\\NeosVR",
   "UseNeosLauncher": false,
   "NeosDataDirectory": "U:\\Neos",
   "NeosCacheDirectory": "U:\\Neos",
@@ -37,7 +36,7 @@ NMM stores its settings in `config.json` in the same directory as the applicatio
 }
 ```
 
-| Configuration      | Default | Description |
+| Config Option     | Default | Description |
 | ------------------ | ------- | ----------- |
 | `NeosInstallDirectory` | "" | The directory where Neos.exe is installed to. |
 | `UseNeosLauncher` | `false` | If `true`, NMM will launch NeosLauncher.exe instead of Neos.exe directly |
