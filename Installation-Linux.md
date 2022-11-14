@@ -1,4 +1,4 @@
-## Running Through Wine (Linux)
+## Running Through Wine
 Please note, this is currently experimental and may not be 100% reliable, but it is possible to run NeosModManager under the [Wine](https://www.winehq.org/) compatibility layer on Linux. For example, on a [Steam Deck](https://www.steamdeck.com/en/).
 
 ### Download
