@@ -16,9 +16,8 @@ These folder include:
 * Mod Folder - Where NeosModLoader loads mods from
 * App Folder - Where NeosModManager is located
 
-
 ## Settings Tab
-
+Allows changing NMM's settings and how it interacts with NeosVR. Options further described below
 
 ## Configuration
 
