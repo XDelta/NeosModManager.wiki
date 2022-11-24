@@ -55,3 +55,9 @@ These are launch argments available for NeosModManager itself:
 | `-verbose` | Verbose Logging Level (Includes all logs from all levels) |
 | `-console` | Console window to see NMM logs live |
 
+## Updating The Mod Manager
+A built-in updater is planned [#10](https://github.com/XDelta/NeosModManager/issues/10)
+
+All the application settings are stored in `config.json`, before updating you may want to copy/backup this file.
+
+Follow the install steps for [[Windows|Installation-Windows]] or [[Linux|Installation-Linux]] either in a new location or on top of your existing install by replacing any duplicate files.
